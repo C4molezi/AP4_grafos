@@ -1,0 +1,7 @@
+# Vagas de estágio oferecidas por cada empresa (nomes fictícios)
+# EMPRESA VAGAS
+AGRODADOS 2
+COOPSUL 2
+JACUI_ENERGIA 1
+PREFEITURA 1
+LAB_UFSM 4

@@ -1,0 +1,6 @@
+# Produção diária disponível em cada silo (cargas de caminhão por dia, valores fictícios)
+# SILO PRODUCAO
+CS 80
+RS 50
+CA 40
+CP 30

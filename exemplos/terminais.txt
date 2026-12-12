@@ -1,0 +1,3 @@
+# Capacidade de operação de vértices (transbordo), em cargas por dia
+# VERTICE CAPACIDADE
+TH 45

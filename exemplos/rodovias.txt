@@ -1,0 +1,26 @@
+# Rede de escoamento da safra até o Porto de Rio Grande (RG).
+# Capacidades em cargas de caminhão por dia (valores fictícios).
+# Trechos rodoviários de mão dupla aparecem nos dois sentidos.
+# ORIGEM DESTINO CAPACIDADE
+RS CS 40
+CS RS 40
+CA CS 25
+CA RP 20
+CS RP 30
+RP CS 30
+CS TH 70
+TH POA 60
+RP POA 15
+POA RG 90
+CS PG 35
+RP PG 30
+PG POA 25
+PG CQ 40
+CS CP 15
+CP CS 15
+CS ES 20
+CP ES 15
+CP PE 25
+ES PE 30
+CQ PE 45
+PE RG 80

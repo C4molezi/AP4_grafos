@@ -1,0 +1,4 @@
+# T não é alcançável a partir de S
+S A 3
+A B 2
+C T 5

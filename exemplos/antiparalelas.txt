@@ -1,0 +1,7 @@
+# Arestas nos dois sentidos entre A e B. Fonte: S, sumidouro: T
+S A 10
+S B 5
+A B 4
+B A 6
+A T 5
+B T 10
